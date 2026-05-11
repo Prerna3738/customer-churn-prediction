@@ -1,0 +1,15 @@
+# Data files (too large for GitHub)
+{data,outputs/WA_Fn-UseC_-Telco-Customer-Churn.csv
+{data,outputs/X_train.csv
+{data,outputs/X_test.csv
+{data,outputs/y_train.csv
+{data,outputs/y_test.csv
+{data,outputs/cleaned_churn.csv
+
+# Trained models
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+.DS_Store

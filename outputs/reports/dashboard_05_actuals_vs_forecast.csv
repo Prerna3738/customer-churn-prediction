@@ -1,0 +1,13 @@
+month,forecast_churn_rate,actual_churn_rate,variance,variance_direction
+Jan,0.3822,0.398,0.0158,Above Forecast
+Feb,0.3937,0.3732,-0.0205,Below Forecast
+Mar,0.3893,0.372,-0.0173,Below Forecast
+Apr,0.3867,0.372,-0.0147,Below Forecast
+May,0.3778,0.3769,-0.0009,Below Forecast
+Jun,0.3778,0.3857,0.0079,Above Forecast
+Jul,0.3759,0.382,0.0061,Above Forecast
+Aug,0.392,0.3763,-0.0157,Below Forecast
+Sep,0.3867,0.3892,0.0025,Above Forecast
+Oct,0.3889,0.3703,-0.0186,Below Forecast
+Nov,0.3751,0.3764,0.0013,Above Forecast
+Dec,0.3941,0.3793,-0.0148,Below Forecast

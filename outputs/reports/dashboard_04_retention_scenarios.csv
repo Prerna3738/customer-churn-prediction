@@ -1,0 +1,10 @@
+scenario,tiers_targeted,customers_targeted,campaign_cost,customers_retained,revenue_saved,net_benefit,net_benefit_per_10k
+Conservative (10%),Critical,260,5200.0,26,30420.0,33020.0,234351.0
+Conservative (10%),Critical + High,554,11080.0,55,64350.0,69770.0,495174.0
+Conservative (10%),Critical + High + Medium,751,15020.0,75,87750.0,95230.0,675869.0
+Base Case (30%),Critical,260,5200.0,78,91260.0,109460.0,776863.0
+Base Case (30%),Critical + High,554,11080.0,166,194220.0,232940.0,1653229.0
+Base Case (30%),Critical + High + Medium,751,15020.0,225,263250.0,315730.0,2240809.0
+Optimistic (50%),Critical,260,5200.0,130,152100.0,185900.0,1319375.0
+Optimistic (50%),Critical + High,554,11080.0,277,324090.0,396110.0,2811285.0
+Optimistic (50%),Critical + High + Medium,751,15020.0,375,438750.0,536230.0,3805749.0

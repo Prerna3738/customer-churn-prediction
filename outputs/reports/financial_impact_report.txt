@@ -1,0 +1,28 @@
+
+======================================================================
+CUSTOMER CHURN FINANCIAL IMPACT REPORT
+Generated: May 11, 2026
+======================================================================
+Total customers scored:      1,409
+Predicted churners:          554 (39.3%)
+Actual churn rate (test):    26.5%
+
+Avg monthly revenue:         $65.00
+Avg churner tenure:          18 months
+Acquisition cost:            $300.00
+Campaign cost/customer:      $20.00
+Retention success rate:      30%
+
+BASE CASE (30% SUCCESS)
+Customers targeted:          554
+Campaign cost:               $11,080
+Customers retained:          166
+Net benefit:                 $232,940
+Scaled to 10,000 customers:  ~$1,653,229 annually
+
+RECOMMENDATIONS
+1. Prioritize Critical + High risk segments for retention campaigns
+2. Target month-to-month customers with fiber internet < 12 months tenure
+3. Offer contract upgrade incentives to month-to-month customers
+4. Review electronic check payment customers for friction reduction
+======================================================================

@@ -1,0 +1,27 @@
+Feature,Mean_SHAP,Rank,% of Total,Cumulative %
+Contract_Two year,0.7411891,1,21.9,21.9
+tenure,0.50430375,2,14.9,36.8
+Contract_One year,0.32198238,3,9.5,46.3
+charges_per_month,0.3083532,4,9.1,55.4
+MonthlyCharges,0.2958638,5,8.8,64.2
+InternetService_Fiber optic,0.2827535,6,8.4,72.6
+TotalCharges,0.23739915,7,7.0,79.6
+PaymentMethod_Electronic check,0.20078194,8,5.9,85.5
+high_risk_flag,0.13910066,9,4.1,89.6
+OnlineSecurity,0.08966515,10,2.7,92.3
+SeniorCitizen,0.078173496,11,2.3,94.6
+MultipleLines,0.06192806,12,1.8,96.4
+PaymentMethod_Mailed check,0.049975004,13,1.5,97.9
+gender_Male,0.038376153,14,1.1,99.0
+PaymentMethod_Credit card (automatic),0.028203363,15,0.8,99.8
+StreamingMovies,0.0,16,0.0,99.8
+PaperlessBilling,0.0,17,0.0,99.8
+Partner,0.0,18,0.0,99.8
+StreamingTV,0.0,19,0.0,99.8
+TechSupport,0.0,20,0.0,99.8
+DeviceProtection,0.0,21,0.0,99.8
+tenure_segment,0.0,22,0.0,99.8
+OnlineBackup,0.0,23,0.0,99.8
+InternetService_No,0.0,24,0.0,99.8
+PhoneService,0.0,25,0.0,99.8
+Dependents,0.0,26,0.0,99.8
